@@ -1,2 +1,10 @@
+# Environnement virtuel
+.venv/
 /venv
+
+#data
 /clean_data.csv
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
